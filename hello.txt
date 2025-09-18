@@ -1,1 +1,7 @@
 Hello Git!
+
+
+New Line Added Here
+
+
+Additional new lines are added
