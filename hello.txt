@@ -10,4 +10,6 @@ Additional new lines are added
 This line is not committed yet
 
 
-This second line is also not committed yet
+
+Bug fix applied here
+
